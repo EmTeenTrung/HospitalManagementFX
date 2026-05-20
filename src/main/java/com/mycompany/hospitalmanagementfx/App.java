@@ -22,7 +22,7 @@ public class App extends Application {
         stage.getIcons().add(new Image(getClass().getResourceAsStream("/com/mycompany/hospitalmanagementfx/icon/logo-hvktmm.png")));
         stage.setScene(scene);
         stage.setResizable(false);
-        stage.setTitle("Hệ thống Quản lý Bệnh viện - Đăng nhập");
+        stage.setTitle("Đăng nhập");
         stage.show();
     }
 

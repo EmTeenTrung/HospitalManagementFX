@@ -51,7 +51,7 @@ public class RegisterController implements Initializable {
             Stage loginStage = new Stage();
             loginStage.getIcons().add(new Image(getClass().getResourceAsStream("/com/mycompany/hospitalmanagementfx/icon/logo-hvktmm.png")));
             loginStage.setScene(new Scene(root));
-            loginStage.setTitle("Đăng ký tài khoản mới");
+            loginStage.setTitle("Hệ thống Quản lý Bệnh viện - Đăng nhập");
             loginStage.setResizable(false);
             loginStage.centerOnScreen();
             loginStage.show();
@@ -59,7 +59,7 @@ public class RegisterController implements Initializable {
             registerStage.close();
 
         } catch (IOException e) {
-            System.out.println("Lỗi mở cửa sổ đăng ký!");
+            System.out.println("Lỗi mở cửa sổ đăng nhập");
             e.printStackTrace();
         }
     }
